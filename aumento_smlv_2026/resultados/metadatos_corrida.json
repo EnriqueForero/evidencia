@@ -1,0 +1,136 @@
+{
+  "generado_utc": "2026-12-02T11:42:24+00:00",
+  "geih_analisis": "0.1.9",
+  "pandas": "3.0.5",
+  "config": {
+    "dir_trabajo": "geih_salario_minimo",
+    "meses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "mes_validacion": 10,
+    "tolerancia": 1000,
+    "banda": [
+      0.95,
+      1.05
+    ],
+    "monto_minimo_auxilio": 1000,
+    "alfa": 0.05,
+    "forzar_descarga": false,
+    "forzar_consolidacion": false
+  },
+  "smmlv": {
+    "2024": 1300000,
+    "2025": 1423500,
+    "2026": 1750905
+  },
+  "auxilio": {
+    "2024": 162000,
+    "2025": 200000,
+    "2026": 249095
+  },
+  "archivos_dane": [
+    {
+      "archivo": "Enero 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24263",
+      "sha256": "5a9a9cddbf7990d875fb940617e6f61528d0f4bffcf6fc79b0a8ddc310384b11"
+    },
+    {
+      "archivo": "Febrero 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24264",
+      "sha256": "abccef62a545c83442cb153576caf8c97c2b14cf70a97d16e7ab9b5ae5c6f815"
+    },
+    {
+      "archivo": "Marzo 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24267",
+      "sha256": "8042e6072cede63794c5e7fff29a31ac6251ba91d272121bcd737ab9c079f634"
+    },
+    {
+      "archivo": "Abril 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24269",
+      "sha256": "ab5058d9930f436cb4c891745c70fea8b13b9906b3236b6255363c2d981d9ce7"
+    },
+    {
+      "archivo": "Mayo 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24268",
+      "sha256": "917ff77040477c10a8e716beca2411bc1409a3a850cd7faf83239b9fbca46e61"
+    },
+    {
+      "archivo": "Junio 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24266",
+      "sha256": "09f8aa61c5d2a8a3b15a8ce9b8896241ffd4b581b0e61bf49938f682b9f1716a"
+    },
+    {
+      "archivo": "Julio 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24265",
+      "sha256": "7e1131b1a76920fba7ea196e0a6ff79d7716cfbd85cd5c8e835a3ad8e9a6e401"
+    },
+    {
+      "archivo": "Agosto 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24307",
+      "sha256": "37bf960cb8485c476e783e061554eb988cb47fcc78ab08e3754df7de6ff75e7e"
+    },
+    {
+      "archivo": "Septiembre 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24324",
+      "sha256": "4811035024413e0b5148d24c3ed30411d4bce6467ad80680a6452ddef8724234"
+    },
+    {
+      "archivo": "Octubre 2025.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/853/download/24382",
+      "sha256": "fd43be71d27865d4fd419b1a2beaca2f48bb0a9aa1bc35db5a342fccd711da58"
+    },
+    {
+      "archivo": "Enero 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24530",
+      "sha256": "88c9d8590627f47412e4744face5cbceeca6ea99541992c3074b97748528a93f"
+    },
+    {
+      "archivo": "Febrero 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24594",
+      "sha256": "c3bbcc59a8869cee0cc6e756ac4251b7ffb778bd27b08c4ef731043885d717fe"
+    },
+    {
+      "archivo": "Marzo 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24674",
+      "sha256": "60160aaa4fa554f483b6a334e345d4cf3702133e4469890ed153985149d0685c"
+    },
+    {
+      "archivo": "Abril 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24703",
+      "sha256": "a3b7f67412f8408f3eeafdfbb631a88345c984b9d1747c554ee4929fb6322907"
+    },
+    {
+      "archivo": "Mayo 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24731",
+      "sha256": "c9024fabd9886ee13f16bb85cc7342cf0e3ebe814712eb73885af12d3e8251f9"
+    },
+    {
+      "archivo": "Junio 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24760",
+      "sha256": "fb18948d177db61c43c1ddca1e53b5a28298d841a59490ce4f89ff4e14cdf7f2"
+    },
+    {
+      "archivo": "Julio 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24791",
+      "sha256": "1f6393d85437ea71eb91ad937dab9b100f596a852dab2587a652582e15a02688"
+    },
+    {
+      "archivo": "Agosto 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24811",
+      "sha256": "9acc52f4a6b52b7953c68159b8123ec603a048fec297f6ea76cbd90f995cb0d0"
+    },
+    {
+      "archivo": "Septiembre 2026.zip",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/900/download/24884",
+      "sha256": "89d54627dd94ce4e4b18336b683fff9abceabfd6c3e4f906d16b56cb88eaffe7"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Datos de entrada: cada notebook los descarga de la fuente oficial; no se versionan.
+**/geih_salario_minimo/
+*.zip
+*.parquet
+*.part
+
+# Entornos y archivos temporales
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
